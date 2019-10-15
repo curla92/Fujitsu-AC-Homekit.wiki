@@ -15,6 +15,7 @@
 # Setup
 
 **Actual Dev Type:**
+
 Shows device name;
 
 **Offset Temp:**
