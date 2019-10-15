@@ -16,7 +16,7 @@
 
 **Actual Dev Type:**
 
-Shows device name;
+*Show device name;*
 
 **Offset Temp:**
 
