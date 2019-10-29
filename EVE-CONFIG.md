@@ -22,6 +22,11 @@
 
 *Show device name;*
 
+**Init State:**
+
+- *0/OFF;*
+- *1/LAST STATE;*
+
 **Offset Temp:**
 
 *Slider to select a value to calibrate temperature of sensor.*
