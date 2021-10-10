@@ -14,7 +14,7 @@
 **Vertical Swing:**
 - *Toggle to active vertical swing; NOT(~~DEFAULT~~)*
 
-**After Reebot it returns to NOT.*
+**After Reebot it returns to default option.*
 
 # Setup
 
@@ -23,6 +23,8 @@
 *Show device name;*
 
 **Init State:**
+
+*Init state saves the last state of AC mode, Target Temp, Fan mode and Temp/Hum Offset;*
 
 - *0/OFF;*
 - *1/LAST STATE;*
@@ -43,6 +45,10 @@
 
 *Toggle to reset device wifi;*
 
+**Homekit Id Reset:**
+
+*Toggle to reset device Homekit Id;*
+
 **ReboOt:**
 
 *Toggle to restart the device;*
@@ -50,5 +56,3 @@
 **Firmware Update:**
 
 *Toggle to update the firmware;*
-
-***FOR RESETTING THE HOMEKIT ACCESSORY YOU HAVE TO REEBOT THE DEVICE AND WHEN WILL BE AVAILABLE AGAIN, TOGGLE SHOW SETUP CONFIG IN EVE 10 TIMES WITHIN 1 MINUTE.***
